@@ -79,6 +79,7 @@ Chosen for saving time day after day, not for being new. Most are free or open s
 - [GitHub Copilot](https://github.com/features/copilot) - Suggestions and chat in the editor.
 - [Claude Code](https://www.anthropic.com/claude-code) - An agent that reads and changes a code base from the terminal.
 - [Aider](https://aider.chat) - An open-source assistant that edits code and commits the changes.
+- [Orkas](https://orkas.ai/) - An open-source desktop workspace for delegating repository changes to coding agents and reviewing their patches and test results.
 
 ## Launchers and tracking
 
