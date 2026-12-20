@@ -83,6 +83,7 @@ Chosen for saving time day after day, not for being new. Most are free or open s
 ## Launchers and tracking
 
 - [Raycast](https://www.raycast.com) - A launcher for macOS with clipboard history, snippets and window management.
+- [ReMynd](https://remyndai.com) - macOS app that gives your computer local photographic memory for you and your AI agents, with local audio transcription and MCP support.
 - [Linear](https://linear.app) - A fast issue tracker.
 - [WakaTime](https://wakatime.com) - Measures where your coding time goes, from editor plug-ins.
 
